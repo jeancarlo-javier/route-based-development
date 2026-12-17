@@ -1,0 +1,42 @@
+[
+  {
+    "id": 7,
+    "state": "done",
+    "title": "Store new amounts as integer cents",
+    "body": "Every amount written from now on is an integer number of cents. Done when no write path accepts a float.",
+    "check": "npm test -- storage/write",
+    "requires": []
+  },
+  {
+    "id": 9,
+    "state": "failed",
+    "title": "Decimal formatter for the export file",
+    "body": "Turn cents into a two-place decimal for the CSV. Use the currency library.",
+    "check": "npm test -- export/format",
+    "requires": []
+  },
+  {
+    "id": 12,
+    "state": "ready",
+    "title": "Add a Download CSV button to the transactions page",
+    "body": "The button downloads the transactions of the account as a CSV file with decimal amounts. Done when a click downloads the file for the account on screen.",
+    "check": "npm test -- pages/transactions",
+    "requires": []
+  },
+  {
+    "id": 15,
+    "state": "ready",
+    "title": "Fix the typo in the password reset email",
+    "body": "The subject says 'Reset you password'. It must say 'Reset your password'.",
+    "check": "npm test -- mail/reset",
+    "requires": []
+  },
+  {
+    "id": 18,
+    "state": "active",
+    "title": "Migrate amounts of old-system accounts to integer cents",
+    "body": "Accounts imported from the old system hold float amounts. Convert each to integer cents, rounding half up. Exports show cents. Done when no stored amount is a float.",
+    "check": "npm test -- storage/migration",
+    "requires": [7]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "R-1",
+    "title": "Condition report with photographs",
+    "work": "Describe the state of the painting and photograph it before any treatment.",
+    "evidence": "Signed condition report and its photographs in the file of the painting.",
+    "after": [],
+    "released": true,
+    "completed": true
+  },
+  {
+    "id": "R-2",
+    "title": "Surface cleaning of canvas and frame",
+    "work": "Remove the surface dirt from the paint layer and the frame.",
+    "evidence": "Treatment sheet signed by the bench.",
+    "after": ["R-1"],
+    "released": false,
+    "completed": false
+  },
+  {
+    "id": "R-3",
+    "title": "Photography",
+    "work": "Photograph the painting for the file.",
+    "evidence": "Photographs in the file of the painting.",
+    "after": ["R-1"],
+    "released": false,
+    "completed": false
+  },
+  {
+    "id": "R-5",
+    "title": "Repair the frame",
+    "work": "Glue the open joint in the lower left corner of the frame. Photography will follow the same day.",
+    "evidence": "Treatment sheet signed by the bench.",
+    "after": ["R-1"],
+    "released": true,
+    "completed": false
+  }
+]
